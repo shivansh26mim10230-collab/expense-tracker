@@ -22,11 +22,11 @@ def add_expense():
  expencetype=str(input("enter what you spend it on")).strip().lower()
  if expencetype in categories:
     total_expense[expencetype] = total_expense.get(expencetype, 0) + expence
+     save_expenses()
     print (f"you spent {expence} on {expencetype}")
  else:
      print("invalid category. Please choose from the following: food, transfer, travel, medical, miscellaneous.")
 
-save_expenses()
 
 
 
